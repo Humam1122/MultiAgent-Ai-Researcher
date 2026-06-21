@@ -1,0 +1,40 @@
+# Backend requirements for Multi-Agent AI Research System
+# Python 3.13+
+
+langchain>=1.3.0
+langgraph>=1.0.0
+langchain-core>=0.3.0
+langchain-community>=0.3.0
+
+# LLM Providers
+langchain-groq>=0.2.0
+langchain-openai>=0.2.0
+langchain-anthropic>=0.2.0
+langchain-google-genai>=2.0.0
+langchain-mistralai>=0.2.0
+langchain-openrouter>=0.1.0  # If available, else custom
+
+# Tools
+langchain-tavily>=0.1.0
+tavily-python>=0.5.0
+
+# Web scraping
+beautifulsoup4>=4.12.0
+requests>=2.32.0
+lxml>=5.0.0  # For BS4 parser
+
+# API
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.9.0
+python-dotenv>=1.0.0
+python-multipart>=0.0.9
+
+# Utilities
+typing-extensions>=4.12.0
+loguru>=0.7.0  # For better logging
+httpx>=0.27.0
+
+# Optional for production
+# langsmith>=0.1.0
+# sentry-sdk>=2.0.0
